@@ -8,6 +8,8 @@
 
 <br>
 
+> ⚠️ **本项目即将于 2026.12.31 归档，不再维护。**
+
 [![npm][npm]][npm-url]
 [![Build Status][build-status]][build-status-url]
 [![Install Size][size]][size-url]

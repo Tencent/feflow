@@ -8,6 +8,8 @@ English | [简体中文](./README.CN.md)
 
 <br>
 
+> ⚠️ **This project will be archived on 2026.12.31 and will no longer be maintained.**
+
 [![npm][npm]][npm-url]
 [![Build Status][build-status]][build-status-url]
 [![Install Size][size]][size-url]
