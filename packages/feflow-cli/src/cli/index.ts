@@ -15,6 +15,7 @@ import {
 } from '../shared/constant';
 import { fileExit } from '../shared/file';
 import Feflow from '../core';
+import exitOnBrokenOutput from './exit-on-broken-output';
 
 const pkg = JSON.parse(stripComments(fs.readFileSync(path.resolve(__dirname, '../../package.json'), 'utf8').replace(/^\ufeff/u, '')));
 
@@ -56,6 +57,10 @@ export default async function entry() {
   process.on('uncaughtException', handleUnexpectedError);
 
   let cmdName: string | undefined = args._.shift();
+  if (cmdName === 'dev') {
+    exitOnBrokenOutput(process.stdout);
+    exitOnBrokenOutput(process.stderr);
+  }
   if (!cmdName && args.version) {
     reporter.report('version', args);
     logger.info(pkg.version);
